@@ -1,0 +1,6 @@
+{
+  "name": "Ready Home Notes",
+  "description": "Calm, plainspoken notes on household emergency readiness for US families aged 50 and up.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,842 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Self-Reliant Home Guide for Families | Ready Home Notes</title>
+  <meta name="description" content="Calm, plainspoken notes on household emergency readiness for US families aged 50 and up. Overview of Self-Reliant Home and simple first steps.">
+  <link rel="canonical" href="https://readyhomenotes.github.io/">
+  <meta property="og:title" content="Self-Reliant Home Guide for Families | Ready Home Notes">
+  <meta property="og:description" content="Calm, plainspoken notes on household emergency readiness for US families aged 50 and up. Overview of Self-Reliant Home and simple first steps.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://readyhomenotes.github.io/">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:wght@600;700&family=Lato:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --primary: #062917;
+      --on-primary: #FFFFFF;
+      --secondary: #8C4F03;
+      --on-secondary: #FFFFFF;
+      --secondary-hover: #744000;
+      --background: #FBF9F5;
+      --on-background: #1B1C1A;
+      --surface: #FBF9F5;
+      --surface-lowest: #FFFFFF;
+      --surface-low: #F5F3EF;
+      --on-surface: #1B1C1A;
+      --on-surface-variant: #424843;
+      --outline-variant: #C2C8C1;
+
+      --font-headline: "Crimson Pro", Georgia, "Times New Roman", serif;
+      --font-body: "Lato", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+
+      --radius-sm: 4px;
+      --radius: 8px;
+      --radius-md: 12px;
+
+      --space-xs: 4px;
+      --space-sm: 8px;
+      --space-md: 16px;
+      --space-lg: 24px;
+      --space-xl: 32px;
+      --space-section: 48px;
+      --page-margin: 20px;
+      --container-max: 1024px;
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background-color: var(--background);
+      color: var(--on-background);
+    }
+
+    body {
+      margin: 0;
+      font-family: var(--font-body);
+      font-size: 17px;
+      line-height: 27px;
+      color: var(--on-background);
+      background-color: var(--background);
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    h1, h2, h3, p, ul, figure {
+      margin: 0;
+    }
+
+    ul {
+      padding: 0;
+      list-style: none;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+    }
+
+    a {
+      color: inherit;
+    }
+
+    a:focus-visible {
+      outline: 2px solid var(--primary);
+      outline-offset: 2px;
+      border-radius: var(--radius-sm);
+    }
+
+    .page-shell {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--container-max);
+      margin-left: auto;
+      margin-right: auto;
+      padding-left: var(--page-margin);
+      padding-right: var(--page-margin);
+    }
+
+    /* 1. Top Disclosure Bar */
+    .disclosure-bar {
+      background-color: var(--surface-low);
+      border-bottom: 1px solid var(--outline-variant);
+    }
+
+    .disclosure-bar .container {
+      padding-top: var(--space-sm);
+      padding-bottom: var(--space-sm);
+    }
+
+    .disclosure-text {
+      font-size: 15px;
+      line-height: 22px;
+      letter-spacing: 0.1px;
+      color: var(--on-surface-variant);
+      text-align: center;
+    }
+
+    /* 2. Header */
+    .site-header {
+      background-color: var(--surface);
+      border-bottom: 1px solid var(--outline-variant);
+    }
+
+    .site-header .container {
+      padding-top: var(--space-md);
+      padding-bottom: var(--space-md);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-md);
+    }
+
+    .brand-link {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-sm);
+      color: var(--primary);
+      text-decoration: none;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .brand-icon {
+      width: 24px;
+      height: 24px;
+      flex-shrink: 0;
+      color: var(--primary);
+    }
+
+    .brand-title {
+      font-family: var(--font-headline);
+      font-size: 24px;
+      line-height: 30px;
+      font-weight: 600;
+      color: var(--primary);
+    }
+
+    .site-nav {
+      display: flex;
+      align-items: center;
+      gap: var(--space-lg);
+      flex-wrap: wrap;
+    }
+
+    .nav-link {
+      font-family: var(--font-body);
+      font-size: 17px;
+      line-height: 27px;
+      color: var(--on-surface);
+      text-decoration: none;
+      white-space: nowrap;
+      flex-shrink: 0;
+      transition: color 150ms ease-out;
+    }
+
+    .nav-link:hover {
+      color: var(--primary);
+      text-decoration: underline;
+      text-underline-offset: 4px;
+    }
+
+    /* Main */
+    main {
+      flex: 1;
+    }
+
+    .section {
+      padding-top: var(--space-xl);
+      padding-bottom: var(--space-xl);
+    }
+
+    .section-band {
+      background-color: var(--surface-low);
+      border-top: 1px solid var(--outline-variant);
+      border-bottom: 1px solid var(--outline-variant);
+    }
+
+    /* 3. Hero Section */
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: var(--space-lg);
+      align-items: center;
+    }
+
+    .hero-copy {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: var(--space-md);
+    }
+
+    .hero-title {
+      font-family: var(--font-headline);
+      font-size: 32px;
+      line-height: 38px;
+      letter-spacing: -0.25px;
+      font-weight: 700;
+      color: var(--primary);
+      text-wrap: balance;
+    }
+
+    .hero-subtitle {
+      font-size: 18px;
+      line-height: 28px;
+      color: var(--on-surface-variant);
+      max-width: 58ch;
+      text-wrap: pretty;
+    }
+
+    .cta-wrap {
+      padding-top: var(--space-xs);
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: var(--space-md) var(--space-lg);
+      border-radius: var(--radius);
+      background-color: var(--secondary);
+      color: var(--on-secondary);
+      font-family: var(--font-body);
+      font-size: 16px;
+      line-height: 22px;
+      letter-spacing: 0.2px;
+      font-weight: 700;
+      text-decoration: none;
+      white-space: nowrap;
+      transition: background-color 150ms ease-out;
+    }
+
+    .btn-primary:hover {
+      background-color: var(--secondary-hover);
+    }
+
+    .media-frame {
+      background-color: var(--surface-lowest);
+      border: 1px solid var(--outline-variant);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+    }
+
+    .media-frame img {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
+    }
+
+    /* Typography helpers */
+    .prose-block {
+      max-width: 65ch;
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-md);
+    }
+
+    .section-heading {
+      font-family: var(--font-headline);
+      font-size: 28px;
+      line-height: 34px;
+      letter-spacing: -0.2px;
+      font-weight: 600;
+      color: var(--primary);
+      text-wrap: balance;
+    }
+
+    .body-lg {
+      font-size: 18px;
+      line-height: 28px;
+      color: var(--on-surface);
+      text-wrap: pretty;
+    }
+
+    .body-md {
+      font-size: 17px;
+      line-height: 27px;
+      color: var(--on-surface-variant);
+      text-wrap: pretty;
+    }
+
+    .section-stack {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-lg);
+    }
+
+    .section-header {
+      max-width: 65ch;
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-xs);
+    }
+
+    /* 5. Two comparison cards */
+    .two-col-cards {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: var(--space-lg);
+      align-items: stretch;
+    }
+
+    .card {
+      height: 100%;
+      background-color: var(--surface-lowest);
+      border: 1px solid var(--outline-variant);
+      border-radius: var(--radius-md);
+      padding: var(--space-lg);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-md);
+    }
+
+    .card-header {
+      display: flex;
+      align-items: center;
+      gap: var(--space-sm);
+    }
+
+    .card-icon {
+      width: 24px;
+      height: 24px;
+      flex-shrink: 0;
+    }
+
+    .card-icon--primary {
+      color: var(--primary);
+    }
+
+    .card-icon--muted {
+      color: var(--on-surface-variant);
+    }
+
+    .card-title {
+      font-family: var(--font-headline);
+      font-size: 24px;
+      line-height: 30px;
+      font-weight: 600;
+      color: var(--primary);
+    }
+
+    .card-list {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-sm);
+      color: var(--on-surface);
+    }
+
+    .card-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: var(--space-sm);
+      font-size: 17px;
+      line-height: 27px;
+    }
+
+    .list-arrow {
+      width: 18px;
+      height: 18px;
+      flex-shrink: 0;
+      margin-top: 5px;
+    }
+
+    /* 6. Simple first steps */
+    .steps-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: var(--space-lg);
+      align-items: center;
+    }
+
+    .steps-list {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-md);
+    }
+
+    .step-card {
+      background-color: var(--surface-lowest);
+      border: 1px solid var(--outline-variant);
+      border-radius: var(--radius-md);
+      padding: var(--space-md);
+      display: flex;
+      align-items: flex-start;
+      gap: var(--space-md);
+    }
+
+    .step-icon {
+      width: 24px;
+      height: 24px;
+      color: var(--primary);
+      flex-shrink: 0;
+      margin-top: 3px;
+    }
+
+    .step-content {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-xs);
+    }
+
+    .step-title {
+      font-family: var(--font-headline);
+      font-size: 20px;
+      line-height: 26px;
+      font-weight: 600;
+      color: var(--primary);
+    }
+
+    /* 7. Guides */
+    .guides-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: var(--space-lg);
+      align-items: stretch;
+    }
+
+    .guide-card {
+      height: 100%;
+      background-color: var(--surface-lowest);
+      border: 1px solid var(--outline-variant);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .guide-card img {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
+    }
+
+    .guide-card-body {
+      padding: var(--space-lg);
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-start;
+      min-height: 88px;
+    }
+
+    .guide-card-label {
+      font-family: var(--font-body);
+      font-size: 14px;
+      line-height: 20px;
+      letter-spacing: 0.2px;
+      font-weight: 700;
+      color: var(--on-surface-variant);
+    }
+
+    /* 8. Footer */
+    .site-footer {
+      background-color: var(--surface-low);
+      border-top: 1px solid var(--outline-variant);
+    }
+
+    .site-footer .container {
+      padding-top: var(--space-xl);
+      padding-bottom: var(--space-xl);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-sm);
+    }
+
+    .footer-brand {
+      font-family: var(--font-headline);
+      font-size: 20px;
+      line-height: 26px;
+      font-weight: 600;
+      color: var(--primary);
+    }
+
+    .footer-note {
+      font-size: 15px;
+      line-height: 22px;
+      letter-spacing: 0.1px;
+      color: var(--on-surface-variant);
+      max-width: 65ch;
+    }
+
+    /* Responsive breakpoints */
+    @media (min-width: 640px) {
+      .guides-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (min-width: 768px) {
+      .container {
+        padding-left: var(--space-xl);
+        padding-right: var(--space-xl);
+      }
+
+      .disclosure-text {
+        text-align: left;
+      }
+
+      .section {
+        padding-top: var(--space-section);
+        padding-bottom: var(--space-section);
+      }
+
+      .hero-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: var(--space-xl);
+      }
+
+      .hero-title {
+        font-size: 44px;
+        line-height: 52px;
+        letter-spacing: -0.5px;
+      }
+
+      .section-heading {
+        font-size: 34px;
+        line-height: 42px;
+        letter-spacing: -0.25px;
+      }
+
+      .two-col-cards {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .steps-grid {
+        grid-template-columns: 7fr 5fr;
+        gap: var(--space-lg);
+      }
+    }
+
+    @media (min-width: 1024px) {
+      .guides-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      *,
+      *::before,
+      *::after {
+        transition-duration: 0.01ms !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page-shell">
+
+    <!-- 1. Top Disclosure Bar -->
+    <div class="disclosure-bar">
+      <div class="container">
+        <p class="disclosure-text">
+          Affiliate disclosure: I earn a commission if you buy through my links.
+        </p>
+      </div>
+    </div>
+
+    <!-- 2. Header -->
+    <header class="site-header">
+      <div class="container">
+        <a href="#top" class="brand-link">
+          <svg class="brand-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M3 10.5 12 3l9 7.5"></path>
+            <path d="M5 9.5V20a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V9.5"></path>
+            <path d="M9.5 21v-6h5v6"></path>
+          </svg>
+          <span class="brand-title">Ready Home Notes</span>
+        </a>
+        <nav aria-label="Primary" class="site-nav">
+          <a href="#what-is-it" class="nav-link">Overview</a>
+          <a href="#first-steps" class="nav-link">First Steps</a>
+          <a href="#guides" class="nav-link">Guides</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="top">
+
+      <!-- 3. Hero Section -->
+      <section class="section">
+        <div class="container">
+          <div class="hero-grid">
+            <div class="hero-copy">
+              <h1 class="hero-title">Getting Your Home Ready, One Step at a Time</h1>
+              <p class="hero-subtitle">
+                Calm, plainspoken notes on household emergency readiness for US families aged 50 and up. No rush, no guesswork, and no clutter.
+              </p>
+              <div class="cta-wrap">
+                <a href="https://c8835k3nplciq7dmk7klqivcb3.hop.clickbank.net" rel="sponsored noopener" class="btn-primary">
+                  See Self-Reliant Home
+                </a>
+              </div>
+            </div>
+
+            <figure class="media-frame">
+              <img src="/src/assets/images/hero_pantry_1798108642789.jpg" alt="A tidy home pantry shelf with stored drinking water jugs, a flashlight, and spare batteries in warm daylight" loading="eager">
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. What is Self-Reliant Home? -->
+      <section id="what-is-it" class="section section-band">
+        <div class="container">
+          <div class="prose-block">
+            <h2 class="section-heading">What is Self-Reliant Home?</h2>
+            <p class="body-lg">
+              <em>Self-Reliant Home</em> is a book by Cade Miller focused on practical, everyday emergency preparation for ordinary households.
+            </p>
+            <p class="body-md">
+              According to the vendor, Cade Miller served 10 years in the US Navy. We have not reviewed the book itself. Check the official sales page for what it covers.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. Who it may suit & Who may not need it -->
+      <section class="section">
+        <div class="container">
+          <div class="two-col-cards">
+
+            <article class="card">
+              <header class="card-header">
+                <svg class="card-icon card-icon--primary" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="12" cy="12" r="9.5"></circle>
+                  <path d="m8.5 12.2 2.4 2.4 4.8-5.1"></path>
+                </svg>
+                <h2 class="card-title">Who it may suit</h2>
+              </header>
+              <ul class="card-list">
+                <li>
+                  <svg class="list-arrow card-icon--primary" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="m9 18 6-6-6-6"></path>
+                  </svg>
+                  <span>Adults 50+ who want a calm, step-by-step household checklist in plain English.</span>
+                </li>
+                <li>
+                  <svg class="list-arrow card-icon--primary" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="m9 18 6-6-6-6"></path>
+                  </svg>
+                  <span>Families preparing for short power outages or winter storms at home.</span>
+                </li>
+                <li>
+                  <svg class="list-arrow card-icon--primary" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="m9 18 6-6-6-6"></path>
+                  </svg>
+                  <span>Readers who prefer one organized reference book over scattered online advice.</span>
+                </li>
+              </ul>
+            </article>
+
+            <article class="card">
+              <header class="card-header">
+                <svg class="card-icon card-icon--muted" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="12" cy="12" r="9.5"></circle>
+                  <path d="M12 11v5"></path>
+                  <circle cx="12" cy="7.5" r="0.6" fill="currentColor" stroke="none"></circle>
+                </svg>
+                <h2 class="card-title">Who may not need it</h2>
+              </header>
+              <ul class="card-list">
+                <li>
+                  <svg class="list-arrow card-icon--muted" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="m9 18 6-6-6-6"></path>
+                  </svg>
+                  <span>Households that already rotate stored water, batteries, and written plans regularly.</span>
+                </li>
+                <li>
+                  <svg class="list-arrow card-icon--muted" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="m9 18 6-6-6-6"></path>
+                  </svg>
+                  <span>People looking for advanced wilderness survival or off-grid homesteading manuals.</span>
+                </li>
+                <li>
+                  <svg class="list-arrow card-icon--muted" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="m9 18 6-6-6-6"></path>
+                  </svg>
+                  <span>Anyone who prefers public checklists from local county emergency offices.</span>
+                </li>
+              </ul>
+            </article>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. Simple first steps -->
+      <section id="first-steps" class="section section-band">
+        <div class="container">
+          <div class="section-stack">
+            <div class="section-header">
+              <h2 class="section-heading">Simple first steps</h2>
+              <p class="body-md">
+                You do not need a book to start today. Three quiet habits cover most short disruptions at home.
+              </p>
+            </div>
+
+            <div class="steps-grid">
+              <div class="steps-list">
+
+                <div class="step-card">
+                  <svg class="step-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M12 3s6.5 7 6.5 11.5a6.5 6.5 0 0 1-13 0C5.5 10 12 3 12 3z"></path>
+                  </svg>
+                  <div class="step-content">
+                    <h3 class="step-title">Store water</h3>
+                    <p class="body-md">
+                      Keep a few sealed gallons of drinking water in a cool pantry or closet—enough for three days per person.
+                    </p>
+                  </div>
+                </div>
+
+                <div class="step-card">
+                  <svg class="step-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M18 6c0 2-2 2-2 4v10a2 2 0 0 1-2 2h-4a2 2 0 0 1-2-2V10c0-2-2-2-2-4V2h12z"></path>
+                    <line x1="6" y1="6" x2="18" y2="6"></line>
+                    <line x1="12" y1="12" x2="12" y2="12.01"></line>
+                  </svg>
+                  <div class="step-content">
+                    <h3 class="step-title">Keep a flashlight and batteries</h3>
+                    <p class="body-md">
+                      Place one dependable flashlight and a fresh pack of batteries in an easy-to-reach kitchen or bedside drawer.
+                    </p>
+                  </div>
+                </div>
+
+                <div class="step-card">
+                  <svg class="step-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M12 20h9"></path>
+                    <path d="M16.5 3.5a2.1 2.1 0 1 1 3 3L7 19l-4 1 1-4Z"></path>
+                  </svg>
+                  <div class="step-content">
+                    <h3 class="step-title">Write a family contact list</h3>
+                    <p class="body-md">
+                      Jot down phone numbers for relatives, doctors, and utilities on paper in case cell phones run out of charge.
+                    </p>
+                  </div>
+                </div>
+
+              </div>
+
+              <figure class="media-frame">
+                <img src="/src/assets/images/family_checklist_notebook_1798108643152.jpg" alt="An open paper notebook with a handwritten family checklist on a wooden kitchen table" loading="lazy">
+              </figure>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. Guides section -->
+      <section id="guides" class="section">
+        <div class="container">
+          <div class="section-stack">
+            <div class="section-header">
+              <h2 class="section-heading">Guides</h2>
+              <p class="body-md">
+                Upcoming notes and practical walkthroughs will be added here.
+              </p>
+            </div>
+
+            <div class="guides-grid">
+              <article class="guide-card">
+                <img src="/src/assets/images/guide_water_storage_1798108643388.jpg" alt="Clean sealed drinking water jugs arranged on a wooden pantry shelf" loading="lazy">
+                <div class="guide-card-body">
+                  <span class="guide-card-label">Coming soon</span>
+                </div>
+              </article>
+
+              <article class="guide-card">
+                <img src="/src/assets/images/guide_home_lighting_1798108643877.jpg" alt="A flashlight, spare batteries, and small battery lantern on a linen-topped table" loading="lazy">
+                <div class="guide-card-body">
+                  <span class="guide-card-label">Coming soon</span>
+                </div>
+              </article>
+
+              <article class="guide-card">
+                <img src="/src/assets/images/guide_home_contacts_1798108643877.jpg" alt="A neat linen-bound household folder and address card on a sunlit wooden desk" loading="lazy">
+                <div class="guide-card-body">
+                  <span class="guide-card-label">Coming soon</span>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- 8. Footer -->
+    <footer class="site-footer">
+      <div class="container">
+        <p class="footer-brand">Ready Home Notes</p>
+        <p class="footer-note">
+          Independent site. Not the creator or owner of the product. No guarantee of safety or results.
+        </p>
+      </div>
+    </footer>
+
+  </div>
+</body>
+</html>
